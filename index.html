@@ -609,27 +609,36 @@
         }
 
         .species-card {
-            background: var(--gray-light);
-            border-radius: 10px;
-            padding: 1.5rem;
-            text-align: center;
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
             transition: all 0.3s ease;
             border: 2px solid transparent;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
         }
 
         .species-card:hover {
             border-color: var(--teal);
-            transform: translateY(-3px);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
         }
 
-        .species-icon {
-            font-size: 3rem;
-            margin-bottom: 1rem;
+        .species-img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .species-card-content {
+            padding: 1.25rem;
+            text-align: center;
         }
 
         .species-card h4 {
             color: var(--navy);
             margin-bottom: 0.5rem;
+            font-size: 1.1rem;
         }
 
         .species-season {
@@ -643,8 +652,9 @@
         }
 
         .species-card p {
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             color: var(--text);
+            line-height: 1.5;
         }
 
         .species-content {
@@ -1551,7 +1561,7 @@
         <div class="container">
             <div class="about-grid">
                 <div class="about-image">
-                    <img src="images/about-captain.jpg" alt="E.J. Stern and the Raleigh Fly Fishing guide team">
+                    <img src="images/guide-ej-stern.jpg" alt="E.J. Stern - Lead Guide at Raleigh Fly Fishing with brown trout">
                 </div>
                 <div class="about-content">
                     <h3>Meet Your Guides</h3>
@@ -1590,52 +1600,68 @@
             </div>
             <div class="species-grid">
                 <div class="species-card">
-                    <div class="species-icon">🐟</div>
-                    <h4>Brown Trout</h4>
-                    <span class="species-season">Year-Round</span>
-                    <p>Wild brown trout thrive in the Smith River tailwater. These wary fish require precise presentations and reward skilled anglers with hard fights and beautiful colors.</p>
+                    <img src="images/species-brown-trout.jpg" alt="Brown Trout caught on fly rod" class="species-img" loading="lazy">
+                    <div class="species-card-content">
+                        <h4>Brown Trout</h4>
+                        <span class="species-season">Year-Round</span>
+                        <p>Wild brown trout thrive in the Smith River tailwater. These wary fish require precise presentations and reward skilled anglers with hard fights.</p>
+                    </div>
                 </div>
                 <div class="species-card">
-                    <div class="species-icon">🌈</div>
-                    <h4>Rainbow Trout</h4>
-                    <span class="species-season">Year-Round</span>
-                    <p>Both stocked and holdover rainbows provide consistent action on the Smith and Dan rivers. Known for acrobatic leaps and aggressive takes on dry flies.</p>
+                    <img src="images/species-rainbow-trout.jpg" alt="Rainbow Trout on fly" class="species-img" loading="lazy">
+                    <div class="species-card-content">
+                        <h4>Rainbow Trout</h4>
+                        <span class="species-season">Year-Round</span>
+                        <p>Both stocked and holdover rainbows provide consistent action on the Smith and Dan rivers. Known for acrobatic leaps and aggressive takes.</p>
+                    </div>
                 </div>
                 <div class="species-card">
-                    <div class="species-icon">🎣</div>
-                    <h4>Smallmouth Bass</h4>
-                    <span class="species-season">Apr - Nov</span>
-                    <p>The New River offers Virginia's premier smallmouth fishing. These bronze warriors attack topwater and streamers with explosive strikes.</p>
+                    <img src="images/species-smallmouth-bass.jpg" alt="Smallmouth Bass fly fishing" class="species-img" loading="lazy">
+                    <div class="species-card-content">
+                        <h4>Smallmouth Bass</h4>
+                        <span class="species-season">Apr - Nov</span>
+                        <p>The New River offers Virginia's premier smallmouth fishing. These bronze warriors attack topwater and streamers with explosive strikes.</p>
+                    </div>
                 </div>
                 <div class="species-card">
-                    <div class="species-icon">⚡</div>
-                    <h4>American Shad</h4>
-                    <span class="species-season">Mar - May</span>
-                    <p>Spring brings incredible shad runs to the Neuse and Eno rivers. These silver rockets are the largest members of the herring family and fight above their weight.</p>
+                    <img src="images/species-shad.jpg" alt="American Shad fly fishing" class="species-img" loading="lazy">
+                    <div class="species-card-content">
+                        <h4>American Shad</h4>
+                        <span class="species-season">Mar - May</span>
+                        <p>Spring brings incredible shad runs to the Neuse and Eno rivers. These silver rockets fight well above their weight class.</p>
+                    </div>
                 </div>
                 <div class="species-card">
-                    <div class="species-icon">🏆</div>
-                    <h4>Striped Bass</h4>
-                    <span class="species-season">Spring & Fall</span>
-                    <p>Land-locked stripers in the Staunton River and anadromous runs in coastal rivers provide opportunities for these powerful predators.</p>
+                    <img src="images/species-striper.jpg" alt="Striped Bass on the fly" class="species-img" loading="lazy">
+                    <div class="species-card-content">
+                        <h4>Striped Bass</h4>
+                        <span class="species-season">Spring & Fall</span>
+                        <p>Land-locked stripers in the Staunton River and anadromous runs in coastal rivers provide powerful battles.</p>
+                    </div>
                 </div>
                 <div class="species-card">
-                    <div class="species-icon">🐠</div>
-                    <h4>White Bass</h4>
-                    <span class="species-season">Mar - May</span>
-                    <p>Spring migrations on the Eno and Neuse offer fast-paced action. White bass school aggressively and can provide 50+ fish days.</p>
+                    <img src="images/species-catfish.jpg" alt="Channel Catfish on fly" class="species-img" loading="lazy">
+                    <div class="species-card-content">
+                        <h4>Channel Catfish</h4>
+                        <span class="species-season">May - Oct</span>
+                        <p>Trophy catfish lurk in the deeper pools of our rivers. These whiskered fighters provide unique fly fishing opportunities.</p>
+                    </div>
                 </div>
                 <div class="species-card">
-                    <div class="species-icon">🌟</div>
-                    <h4>Brook Trout</h4>
-                    <span class="species-season">Year-Round</span>
-                    <p>Native Southern Appalachian brook trout inhabit the headwaters of the Dan River. These jewel-colored fish are a true backcountry treasure.</p>
+                    <img src="images/species-bass-closeup.jpg" alt="Bass closeup fly fishing" class="species-img" loading="lazy">
+                    <div class="species-card-content">
+                        <h4>Spotted Bass</h4>
+                        <span class="species-season">Apr - Oct</span>
+                        <p>Aggressive spotted bass inhabit many NC warmwater rivers. Great for beginners with consistent action on streamers.</p>
+                    </div>
                 </div>
                 <div class="species-card">
-                    <div class="species-icon">🔥</div>
-                    <h4>Largemouth Bass</h4>
-                    <span class="species-season">Apr - Oct</span>
-                    <p>The Cape Fear River and warmwater stretches offer excellent sight-fishing opportunities for these aggressive predators.</p>
+                    <img src="images/species-largemouth-bass.jpg" alt="Largemouth Bass fly fishing" class="species-img" loading="lazy">
+                    <div class="species-card-content">
+                        <h4>Largemouth Bass</h4>
+                        <span class="species-season">Apr - Oct</span>
+                        <p>The Cape Fear River and warmwater stretches offer excellent sight-fishing for these bucket-mouthed predators.</p>
+                    </div>
                 </div>
             </div>
             <div class="species-content">
